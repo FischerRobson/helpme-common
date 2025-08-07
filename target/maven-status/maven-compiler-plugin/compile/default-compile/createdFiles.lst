@@ -1,4 +1,0 @@
-com/helpme/common/utils/FileSizeUtils.class
-com/helpme/common/App.class
-com/helpme/common/amqp/FileChunkMessage.class
-com/helpme/common/amqp/RabbitMQConstants.class
